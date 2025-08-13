@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chess - UI Game</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1>Chess</h1>
+        <div class="controls">
+          <button id="resetButton" type="button" aria-label="Reset Game">Reset</button>
+        </div>
+      </header>
+
+      <section class="status-bar" role="status" aria-live="polite">
+        <div id="turnIndicator">White to move</div>
+        <div id="gameState"></div>
+      </section>
+
+      <main class="main">
+        <div id="boardWrapper">
+          <div id="board" class="board" aria-label="Chessboard" role="grid" aria-rowcount="8" aria-colcount="8"></div>
+        </div>
+        <aside class="sidebar">
+          <h2>Moves</h2>
+          <ol id="moveList" class="move-list" aria-label="Move list"></ol>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        <span>UI-only implementation: legal moves, check and stalemate, auto-queen promotion. No castling or en passant (yet).</span>
+      </footer>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
